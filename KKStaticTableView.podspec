@@ -16,16 +16,13 @@ Pod::Spec.new do |s|
   #
 
   s.name         = "KKStaticTableView"
-  s.version      = "0.1.0"
-  s.summary      = "A short description of KKStaticTableView."
+  s.version      = "1.0.0"
+  s.summary      = "A simple and declarative static table view library for iOS written in Swift."
 
   s.description  = <<-DESC
-                   A longer description of KKStaticTableView in Markdown format.
-
-                   * Think: Why did you write this? What is the focus? What does it do?
-                   * CocoaPods will be using this to generate tags, and improve search results.
-                   * Try to keep it short, snappy and to the point.
-                   * Finally, don't worry about the indent, CocoaPods strips it!
+                   KKStaticTableView is a library that makes it easy to create static table views in iOS.
+                   It provides a simple API for adding sections and cells with custom actions.
+                   Now fully migrated to Swift for better type safety and modern Swift features.
                    DESC
 
   s.homepage     = "https://github.com/ifapmzadu6/KKStaticTableView.git"
@@ -52,7 +49,7 @@ Pod::Spec.new do |s|
   #  Specify a social_media_url where others can refer to, for example a twitter
   #  profile URL.
   #
-  
+
   s.author             = { "ifapmzadu6" => "ifapmzadu6@gmail.com" }
   # Or just: s.author    = "ifapmzadu6"
   # s.authors            = { "ifapmzadu6" => "ifapmzadu6@gmail.com" }
@@ -65,7 +62,8 @@ Pod::Spec.new do |s|
   #
 
   # s.platform     = :ios
-  s.platform     = :ios, "7.0"
+  s.platform     = :ios, "12.0"
+  s.swift_version = "5.0"
 
   #  When using multiple platforms
   # s.ios.deployment_target = "5.0"
@@ -89,10 +87,10 @@ Pod::Spec.new do |s|
   #  Not including the public_header_files will make all headers public.
   #
 
-  s.source_files  = "KKStaticTableView/**/*.{h,m}"
+  s.source_files  = "KKStaticTableView/**/*.{swift}"
   #s.exclude_files = "Classes/Exclude"
 
-  s.public_header_files = "KKStaticTableView/KKStaticTableView.h"
+  # s.public_header_files = "KKStaticTableView/KKStaticTableView.h"
 
 
   # ――― Resources ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
